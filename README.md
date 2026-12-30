@@ -2,6 +2,13 @@
 
 One overview of all the images and PDFs in your vault, built with DataviewJS for Obsidian.
 
+## Screenshots
+
+<p>
+  <img src="screenshots/images.jpg" alt="Images gallery on Android" width="320">
+  <img src="screenshots/documents.jpg" alt="Documents gallery on Android" width="320">
+</p>
+
 ## Features
 
 - Separate galleries for images and PDFs
