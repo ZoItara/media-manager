@@ -30,4 +30,4 @@ One overview of all the images and PDFs in your vault, built with DataviewJS for
 
 ## AI disclosure
 
-The first version of this code was written with ChatGPT. It was improved with Claude, an AI model by Anthropic.
+The first version of this code was written with ChatGPT. It was improved with Claude, an AI model by Anthropic. Tested and used by author. 
